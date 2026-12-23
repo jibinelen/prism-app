@@ -1,6 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.14",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.14/Prism-v1.0.14.apk",
-  "notes": "Loading screen, separate Summary and Analytics, remembers your sheet, light and dark mode."
+  "versionCode": 15,
+  "versionName": "1.0.15",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.15/Prism-v1.0.15.apk",
+  "sizeBytes": 23644054,
+  "sha256": "9408e10382b6f01b1b40fd90e577877b00de278303f4550b5afb90fa6bdcb2e7",
+  "notes": "Updates now download and install inside Prism, with progress and safety checks. The update link box is gone; it is built in. New About and updates page in Settings."
 }
