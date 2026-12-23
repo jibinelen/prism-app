@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.16",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.16/Prism-v1.0.16.apk",
-  "sizeBytes": 23969368,
-  "sha256": "23265d81ed0db752b90c173747a5c7c118419f18ee1919adef54edb37ed6022f",
-  "notes": "Camp and other sheets now read correctly: right tab, right lead count, Status and Department first, leads by day, compare two columns. The confusing view switcher is gone. Digital Leads totals are unchanged."
+  "versionCode": 17,
+  "versionName": "1.0.17",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.17/Prism-v1.0.17.apk",
+  "sizeBytes": 15732840,
+  "sha256": "2a0c3294ba7bba39ea6d375615b68235db3b24a137166882499964a7595a68d5",
+  "notes": "New clear glass look. Faster opening. Ask gives correct answers with charts, and says so when it cannot answer. Campaigns show visits after they end. Ad spend and return are correct. Works with more kinds of sheets. Update check no longer gets stuck."
 }
