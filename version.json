@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.15",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.15/Prism-v1.0.15.apk",
-  "sizeBytes": 23644054,
-  "sha256": "9408e10382b6f01b1b40fd90e577877b00de278303f4550b5afb90fa6bdcb2e7",
-  "notes": "Updates now download and install inside Prism, with progress and safety checks. The update link box is gone; it is built in. New About and updates page in Settings."
+  "versionCode": 16,
+  "versionName": "1.0.16",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.16/Prism-v1.0.16.apk",
+  "sizeBytes": 23969368,
+  "sha256": "23265d81ed0db752b90c173747a5c7c118419f18ee1919adef54edb37ed6022f",
+  "notes": "Camp and other sheets now read correctly: right tab, right lead count, Status and Department first, leads by day, compare two columns. The confusing view switcher is gone. Digital Leads totals are unchanged."
 }
