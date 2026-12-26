@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.18",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.18/Prism-v1.0.18.apk",
-  "sizeBytes": 15962696,
-  "sha256": "7f5bc00f3db7be00f5620f889c170c4271fd647f9e4a564b2d70b0dbd337b4ff",
-  "notes": "Live campaigns from their own sheets, your own dates, day by day charts, campaign comparison, cost per lead and visit, one page PDF report, softer dark mode."
+  "versionCode": 19,
+  "versionName": "1.0.19",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.19/Prism-v1.0.19.apk",
+  "sizeBytes": 16019628,
+  "sha256": "50082cdc66654e0730d131b19df3327f825cc0ab09fb403c0d066c81c5526df5",
+  "notes": "Correct totals for This financial year and for your own dates, opens on the current month, clear month names, month summary as a picture, one Share button on Home, home screen widget, cleaner dark mode."
 }
