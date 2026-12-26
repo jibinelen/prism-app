@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.17",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.17/Prism-v1.0.17.apk",
-  "sizeBytes": 15732840,
-  "sha256": "2a0c3294ba7bba39ea6d375615b68235db3b24a137166882499964a7595a68d5",
-  "notes": "New clear glass look. Faster opening. Ask gives correct answers with charts, and says so when it cannot answer. Campaigns show visits after they end. Ad spend and return are correct. Works with more kinds of sheets. Update check no longer gets stuck."
+  "versionCode": 18,
+  "versionName": "1.0.18",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.18/Prism-v1.0.18.apk",
+  "sizeBytes": 15962696,
+  "sha256": "7f5bc00f3db7be00f5620f889c170c4271fd647f9e4a564b2d70b0dbd337b4ff",
+  "notes": "Live campaigns from their own sheets, your own dates, day by day charts, campaign comparison, cost per lead and visit, one page PDF report, softer dark mode."
 }
