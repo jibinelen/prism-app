@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.19/Prism-v1.0.19.apk",
-  "sizeBytes": 16019628,
-  "sha256": "50082cdc66654e0730d131b19df3327f825cc0ab09fb403c0d066c81c5526df5",
-  "notes": "Correct totals for This financial year and for your own dates, opens on the current month, clear month names, month summary as a picture, one Share button on Home, home screen widget, cleaner dark mode."
+  "versionCode": 21,
+  "versionName": "1.0.21",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.21/Prism-v1.0.21.apk",
+  "sizeBytes": 3949099,
+  "sha256": "2c536f6d6347d783cd550da94ce34924ae04d80e3aa2c31750e1a7a3e423e4dd",
+  "notes": "Weekly chart inside each month, running campaigns with end dates, doctor and department pages, compare two months, Ask in English, Manglish and Malayalam, Google review trends, and a much smaller download."
 }
