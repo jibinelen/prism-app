@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.21",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.21/Prism-v1.0.21.apk",
-  "sizeBytes": 3949099,
-  "sha256": "2c536f6d6347d783cd550da94ce34924ae04d80e3aa2c31750e1a7a3e423e4dd",
-  "notes": "Weekly chart inside each month, running campaigns with end dates, doctor and department pages, compare two months, Ask in English, Manglish and Malayalam, Google review trends, and a much smaller download."
+  "versionCode": 23,
+  "versionName": "1.0.23",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.23/Prism-v1.0.23.apk",
+  "sizeBytes": 3998263,
+  "sha256": "969522818db54b1ef34f51b21d8ffab670737c96a04781237be524b1d0cd33bc",
+  "notes": "New Google reviews Home with count, average and star graph, tap a complaint to read its reviews, low-rating alert, booking check, save and restore your set-up, new purple and peach look, and a month report PDF you can share."
 }
