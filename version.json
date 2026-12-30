@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.24",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.24/Prism.v1.0.24.apk",
-  "sizeBytes": 4047415,
-  "sha256": "065b9e3d0efb215337b2643401b57447a64ca24578c78e618141522a62f007c2",
-  "notes": "Prism v1.0.24 (Fix 1): keeps Home on Reviews | Metrics for recognised Google Business Profile workbooks with Analytics-only Tabs view; per-cell not-reported-yet exclusions with per-card Up to date, missing-day count, and per-day average; shows first 8 themes with Show all; hides Summary tag on Rating only reviews; and excludes generic staff groups from Doctors and staff mentioned."
+  "versionCode": 25,
+  "versionName": "1.0.25",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.25/Prism.v1.0.25.apk",
+  "sizeBytes": 4096571,
+  "sha256": "53dc0858f161f590e020afea1d9dc48d180d5a9039458221a2e02f8e343092c6",
+  "notes": "Prism v1.0.25: fixes immediate launch crash when upgrading from v1.0.23/v1.0.24 (restored Kotlin metadata keep rules for saved workbook cache models, added cache-load crash protection, and fixed update banner Retry using a stale failed link)."
 }
