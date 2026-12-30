@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.23",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.23/Prism-v1.0.23.apk",
-  "sizeBytes": 3998263,
-  "sha256": "969522818db54b1ef34f51b21d8ffab670737c96a04781237be524b1d0cd33bc",
-  "notes": "New Google reviews Home with count, average and star graph, tap a complaint to read its reviews, low-rating alert, booking check, save and restore your set-up, new purple and peach look, and a month report PDF you can share."
+  "versionCode": 24,
+  "versionName": "1.0.24",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/latest/download/app-debug.apk",
+  "sizeBytes": 4047415,
+  "sha256": "065b9e3d0efb215337b2643401b57447a64ca24578c78e618141522a62f007c2",
+  "notes": "Prism v1.0.24 (Fix 1): keeps Home on Reviews | Metrics for recognised Google Business Profile workbooks with Analytics-only Tabs view; per-cell not-reported-yet exclusions with per-card Up to date, missing-day count, and per-day average; shows first 8 themes with Show all; hides Summary tag on Rating only reviews; and excludes generic staff groups from Doctors and staff mentioned."
 }
