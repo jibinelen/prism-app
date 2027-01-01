@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.25",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.25/Prism.v1.0.25.apk",
-  "sizeBytes": 4096571,
-  "sha256": "53dc0858f161f590e020afea1d9dc48d180d5a9039458221a2e02f8e343092c6",
-  "notes": "Prism v1.0.25: fixes immediate launch crash when upgrading from v1.0.23/v1.0.24 (restored Kotlin metadata keep rules for saved workbook cache models, added cache-load crash protection, and fixed update banner Retry using a stale failed link)."
+  "versionCode": 26,
+  "versionName": "1.0.26",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.26/app-debug.apk",
+  "sizeBytes": 4244323,
+  "sha256": "206ad04f1e4d7a60928b726d656f3422fa0d82abeb428c66d1fcbc035e94a31c",
+  "notes": "Automatic backup of your set-up. 7, 15 and 30 days on Digital Leads. Tap any number to see what it is made of. Sheet check. Monthly review PDF. Safer updates."
 }
