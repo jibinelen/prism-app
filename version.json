@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.28",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.28/Prism-v1.0.28.apk",
-  "sizeBytes": 4260787,
-  "sha256": "756dd293fd327f749848094ddd1f55fe432dff2abefee2bdc3e41148b25459d1",
-  "notes": "Private columns hidden more strictly. Widget, Together, 30 days, Compare months, Not a Lead and Ask bookings corrected."
+  "versionCode": 29,
+  "versionName": "1.0.29",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.29/Prism-v1.0.29.apk",
+  "sizeBytes": 4567880,
+  "sha256": "7b8ffe5824a5fc07142b4388d29c1dbae7a3cef10015d4c09f2c28c8b81e83f3",
+  "notes": "Open private Google Sheets with Connect Google. Campaign start and end marks on lead charts. Monday summary, off at first."
 }
