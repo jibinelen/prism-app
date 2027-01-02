@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.29/Prism-v1.0.29.apk",
-  "sizeBytes": 4567880,
-  "sha256": "7b8ffe5824a5fc07142b4388d29c1dbae7a3cef10015d4c09f2c28c8b81e83f3",
-  "notes": "Open private Google Sheets with Connect Google. Campaign start and end marks on lead charts. Monday summary, off at first."
+  "versionCode": 30,
+  "versionName": "1.0.30",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.30/Prism-v1.0.30.apk",
+  "sizeBytes": 4567876,
+  "sha256": "96cdefdcad8304541ea97bcc5349cd995ab7e06eed27b7e11f540fcffb075e30",
+  "notes": "Google account shows which mail is signed in, and you pick the mail first. Connect works in one go with App lock on. Disconnect is quick. Clearer message when Google did not allow Sheets."
 }
