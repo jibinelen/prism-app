@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.27",
-  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.27/Prism-v1.0.27.apk",
-  "sizeBytes": 4260707,
-  "sha256": "76e91636d5b75c97951654a0157c45e230486822bcc621e33e009eaf7801c24a",
-  "notes": "Shared summaries now match the period on screen. Google Reviews summary. Sheet links work without https. Large CSV exports go out as a file. Correct month number on the widget."
+  "versionCode": 28,
+  "versionName": "1.0.28",
+  "apkUrl": "https://github.com/jibinelen/prism-app/releases/download/v1.0.28/Prism-v1.0.28.apk",
+  "sizeBytes": 4260787,
+  "sha256": "756dd293fd327f749848094ddd1f55fe432dff2abefee2bdc3e41148b25459d1",
+  "notes": "Private columns hidden more strictly. Widget, Together, 30 days, Compare months, Not a Lead and Ask bookings corrected."
 }
